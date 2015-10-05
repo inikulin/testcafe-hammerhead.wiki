@@ -11,3 +11,5 @@ connection-reset.js to connection-reset-guard.js
 request-agent to agent
 
 Move agent, windows domain, guard and request to destination request
+
+Content utilities should not expecte our Charset implementation
